@@ -5,7 +5,7 @@ function UseEffect ()
     const [ employees, setEmployee ] = useState( [
         { id: 1, firstName: "Edonisa", role: "student" },
         { id: 2, firstName: "Qerimi", role: "student" },
-        { id: 3, firstName: "Art", role: "student" },
+        { id: 3, firstName: "Art", role: "students" },
     ] )
     useEffect( () =>
     {
